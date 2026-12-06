@@ -1,0 +1,9 @@
+joint inverse rate 61410557492 / 10^12 0.061410557491306
+Direct angular upper equals streaming upper: 142970353547/250000000000
+common inverse rate 61410557492 / 10^12 0.061410557491306
+Buchstab upper for the full rank-at-least-10 inverse tail 35119556465 / 10^12 0.03511955646420155
+improvement on the previous full inverse upper 129250047 / 10^12 0.00012925004723521004
+whole bad-rank angle fee 35119556465 / 10^12 0.03511955646420155
+common-weight prefix saving 6820742000 / 10^12 0.006820742
+original Chen margin before companion 28383934134 / 10^12 0.028383934134758
+net lower 85119670 / 10^12 8.511967055644823e-05

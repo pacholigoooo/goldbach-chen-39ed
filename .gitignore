@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.olean
+*.olean.*
+*.ilean
+*.obj
+*.exe
+*.log
+*.sqlite3*
+.venv/
+.lake/
+build/
+goldbach-two-sol-1130/
+

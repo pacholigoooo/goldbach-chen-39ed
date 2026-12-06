@@ -1,0 +1,141 @@
+{
+  "coverage_blocks": 1590,
+  "integer_type": "uint64",
+  "seed_count": 3604,
+  "total_disjoint_targets": 53255,
+  "prime_factor_probes": [
+    {
+      "p": 4295360519,
+      "p_plus_two": [
+        [
+          65539,
+          2
+        ]
+      ],
+      "chen": true
+    },
+    {
+      "p": 4295491589,
+      "p_plus_two": [
+        [
+          65537,
+          1
+        ],
+        [
+          65543,
+          1
+        ]
+      ],
+      "chen": true
+    },
+    {
+      "p": 6606457283,
+      "p_plus_two": [
+        [
+          5,
+          1
+        ],
+        [
+          20161,
+          1
+        ],
+        [
+          65537,
+          1
+        ]
+      ],
+      "chen": false
+    }
+  ],
+  "independent_extremum_check": [
+    {
+      "k": 1,
+      "n": 16205222266,
+      "all_seeds_through_cutoff": [
+        513047
+      ]
+    },
+    {
+      "k": 2,
+      "n": 5233091866,
+      "all_seeds_through_cutoff": [
+        58937,
+        614687
+      ]
+    },
+    {
+      "k": 3,
+      "n": 16304774026,
+      "all_seeds_through_cutoff": [
+        185057,
+        608297,
+        696497
+      ]
+    }
+  ],
+  "windows": [
+    {
+      "first_target": 749975428,
+      "last_target": 750024580,
+      "targets": 8193,
+      "exact_seed_min": 36,
+      "first_min_target": 749979526,
+      "exact_seed_max": 570,
+      "seed_witnesses": 1942862
+    },
+    {
+      "first_target": 4294942720,
+      "last_target": 4294991872,
+      "targets": 8193,
+      "exact_seed_min": 31,
+      "first_min_target": 4294947736,
+      "exact_seed_max": 491,
+      "seed_witnesses": 1684947
+    },
+    {
+      "first_target": 4295335948,
+      "last_target": 4295385100,
+      "targets": 8193,
+      "exact_seed_min": 32,
+      "first_min_target": 4295381386,
+      "exact_seed_max": 483,
+      "seed_witnesses": 1701511
+    },
+    {
+      "first_target": 6606432712,
+      "last_target": 6606481864,
+      "targets": 8193,
+      "exact_seed_min": 29,
+      "first_min_target": 6606476326,
+      "exact_seed_max": 470,
+      "seed_witnesses": 1629178
+    },
+    {
+      "first_target": 9999975424,
+      "last_target": 10000024576,
+      "targets": 8193,
+      "exact_seed_min": 25,
+      "first_min_target": 9999978466,
+      "exact_seed_max": 469,
+      "seed_witnesses": 1578742
+    },
+    {
+      "first_target": 16304749450,
+      "last_target": 16304798602,
+      "targets": 8193,
+      "exact_seed_min": 25,
+      "first_min_target": 16304774026,
+      "exact_seed_max": 434,
+      "seed_witnesses": 1543445
+    },
+    {
+      "first_target": 19999975420,
+      "last_target": 19999999996,
+      "targets": 4097,
+      "exact_seed_min": 25,
+      "first_min_target": 19999998286,
+      "exact_seed_max": 402,
+      "seed_witnesses": 763426
+    }
+  ]
+}

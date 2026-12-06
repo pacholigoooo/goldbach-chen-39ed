@@ -1,0 +1,4 @@
+# X=1000000000 first_n=1500000616 last_n=1999999066 targets=476190 qlo=833600897 qhi=874515197 rights_exact=199 rights_restricted=199 slab_size=33554432
+# section	slab	first_n	count	exact_min	exact_min_n	exact_min_count	exact_max	exact_total	exact_below8	exact_first_below8	exact_below32	restricted_min	restricted_min_n	restricted_min_count	restricted_max	restricted_total	restricted_below8	restricted_first_below8	restricted_below32
+slab	0	1500000616	476190	6	1518653866	3	62	12462437	9	1518653866	391594	5	1518653866	1	62	12350512	14	1518653866	396724
+summary	0	1500000616	476190	6	1518653866	3	62	12462437	9	1518653866	391594	5	1518653866	1	62	12350512	14	1518653866	396724

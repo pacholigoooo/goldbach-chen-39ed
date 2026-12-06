@@ -1,0 +1,2 @@
+18m targets 1700000 right 5522 verified_blockers 22088 equal_span_endpoint_pairs 203 optimal_intervals 4 sha256 6071e04e51c1d6442a9d8b8773168f036e65fe354955a551b92248c4546a430b
+100m targets 8666667 right 2037 verified_blockers 8148 equal_span_endpoint_pairs 25 optimal_intervals 4 sha256 095cb675efd5557eb1bbf8ec6a1c4f7d89295011bc4cc72a0b8b2c37358fdb03

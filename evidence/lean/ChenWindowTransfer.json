@@ -1,0 +1,13 @@
+{
+  "kind": "finite-window counting implication with a fixed right summand",
+  "source_sha256": "5da522e2a2d2247d6b9d965a3a4acba14f00637c67a1e2c5e92c61244d7fb2fc",
+  "lean": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "finished": "2026-12-05T19:50:18+08:00",
+  "returncode": 0,
+  "axioms": [
+    "'QuickChenWindow.consecutive_representations' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'QuickChenWindow.fixed_right_count' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'QuickChenWindow.prime_misses_plus_known_hits' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'QuickChenWindow.example_right_pair' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

@@ -1,0 +1,5 @@
+row 347: 309661 fixed rights, first 10422647, last 110857285697, checksum 12868947091599561170
+row 353: 309661 fixed rights, first 10142303, last 110499109703, checksum 10035521690161908766
+row 647: 309661 fixed rights, first 10070147, last 110670921497, checksum 7935493136457134240
+row 653: 309661 fixed rights, first 10106903, last 110833419503, checksum 11303261043107970164
+All 175 target rows are covered; independent trial pass 1

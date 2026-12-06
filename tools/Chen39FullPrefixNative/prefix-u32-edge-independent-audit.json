@@ -1,0 +1,1 @@
+{"coverage_blocks": 342, "independent_small_prefix": 100000, "trial_checked_boundary_and_random_targets": 939, "full_trial_small_fallbacks": [4, 10, 16, 226], "independent_numpy_target_count": 81921, "small_p_equals_three_records": [{"n": 10, "p_q_t": [[5, 5, 11], [3, 7, 13]]}, {"n": 16, "p_q_t": [[11, 5, 11], [5, 11, 17], [3, 13, 19]]}], "n226_companion": [7, 7]}

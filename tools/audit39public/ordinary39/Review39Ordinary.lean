@@ -1,0 +1,15 @@
+import QuantRowsToJoint39Squarefree
+import QuantRowsToJoint39OmegaFinal
+import Chen39PowerPositive
+import Chen39RightProjectionUpper
+import Chen39FiveAdjustedWeight
+
+#check ChenSquareSample.SieveFourier.remove_presieved_logprime_explicit39
+#print axioms QuantRowsToJoint39ExplicitFourier.ranked_physical_blocks
+#print axioms QuantRowsToJoint39Final.fixed_power_joint_count
+#print axioms Chen39PowerPositive.almost_all_bounded_factors
+#print axioms QuantRowsToJoint39Squarefree.fixed_power_joint_squarefree_count
+#print axioms QuantRowsToJoint39OmegaFinal.original_rank_log_joint_count
+#print axioms Chen39RightProjectionUpper.right_supply_order
+#print axioms Chen39FiveAdjustedWeight.true_lower
+#print axioms Chen39FiveAdjustedWeight.positive_mass_witness

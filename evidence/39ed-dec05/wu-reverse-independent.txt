@@ -1,0 +1,7 @@
+{"rough":"8000","tripleUnits":"3247420967204","fourUnits":"203545508481","combinedUnits":"3450966475685","boxes":788}
+{"rough":"8400","tripleUnits":"2760034295586","fourUnits":"203882518305","combinedUnits":"2963916813891","boxes":718}
+{"rough":"8600","tripleUnits":"2520195701453","fourUnits":"204051442054","combinedUnits":"2724247143507","boxes":684}
+{"rough":"8800","tripleUnits":"2285532789633","fourUnits":"204220645953","combinedUnits":"2489753435586","boxes":650}
+{"rough":"9000","tripleUnits":"2051223676450","fourUnits":"204390130700","combinedUnits":"2255613807150","boxes":616}
+{"rough":"9200","tripleUnits":"1817567548399","fourUnits":"204559896995","combinedUnits":"2022127445394","boxes":582}
+{"rough":"10000","tripleUnits":"567025339209","fourUnits":"205241791730","combinedUnits":"772267130939","boxes":330}

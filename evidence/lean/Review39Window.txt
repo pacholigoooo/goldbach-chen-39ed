@@ -1,0 +1,5 @@
+'Chen39RightProjectionUpper.right_supply_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chen39HardModelObstruction.not_model_lower_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chen39FiveAdjustedWeight.mass_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chen39AdjustedConvolution.high_failed_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Review39Window.literal_frozen' depends on axioms: [propext, Classical.choice, Quot.sound]

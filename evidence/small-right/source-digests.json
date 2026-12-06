@@ -1,0 +1,14 @@
+{
+  "wu96950Pointwise": {
+    "original_recipe_sha256": "d91dba79da3d205baced06307244b5f770e3af27e235803396f1f516718ed2eb",
+    "certificate_sha256": "c51e99858e3e96a90f0f231fadbbd9dd08c008a5f25f11988964e29de427e05b"
+  },
+  "wuRectangle96732": {
+    "original_recipe_sha256": "81b52edeece33e3708fb10d107a91c96d52257bb41ed39af001f9dec923d9fb4",
+    "certificate_sha256": "ac193e221ce1720335a2a543dc0fb72aa884a1776486e45f315cfc728be6ba74"
+  },
+  "wuRectangleAlmost95232": {
+    "original_recipe_sha256": "8f95a3fae738f13db8b11697578594079cbf330871054e7d82c62bd236ba955c",
+    "certificate_sha256": "2357a1bd1bd7eaf5c63e3285a92ae31290354dfb6788d820d633f6699ac22d68"
+  }
+}

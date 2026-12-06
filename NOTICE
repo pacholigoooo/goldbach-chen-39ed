@@ -1,0 +1,46 @@
+Goldbach Chen 39ed research archive
+Copyright 2026 the 39ed research contributors (pacholigoooo).
+Published under the Apache License, Version 2.0. See LICENSE.
+
+The 39ed group developed and reviewed mathematical notes, Lean extensions,
+experiments and verification scripts with assistance from OpenAI Codex and
+GPT models. This is an independent research release. No official verification
+of the full 39ed claim is asserted.
+
+Goldbach project
+https://github.com/CGandGameEngineLearner/goldbach-proofs
+Source revision de423746b17cfa099340988b7f9f45a04039cdf6 and the revisions
+identified in individual files. Apache-2.0. The original contributors retain
+their credits. The public 39ed branch was contributed by pacholigoooo at
+https://github.com/pacholigoooo/goldbach-proofs/tree/1844ae0a7b0d401cd4b19cebba6abf01324db020/research/notes
+The Chen weights, progression counts, upper sieves and Fourier proofs have
+been adapted for common summands and explicit quantitative estimates.
+Examples include ChenHitsLogarithmic, ChenRightWindowLogTwo, ChenZeroTransfer,
+ChenUniformResidue, Chen39LocalResidueHits, Chen39LocalResidueMass,
+Chen39NextPositive and Chen39SourceFourier. Their source comments and
+modification descriptions have been preserved. The statement in public/
+is an excerpt without the placeholder proof.
+
+Linear sieve audit slice
+https://github.com/subfish-zhou/goldbach-lean/tree/9d4c3a4010d42aedd9e7231bf94386019cfffccc
+Apache-2.0. Includes contributions of Nous Research. See the original
+attribution in third_party/linear-sieve/Chen39LinearSieveAuditOfficialSlice.lean.
+The two Suzuki source modules were adapted to the project toolchain and
+the underlying sieve development is credited to goldbach-proofs PR 3771.
+
+Hex ECPP
+Copyright (c) 2026, original Hex ECPP rights holder. Original author
+Kim Morrison. Apache-2.0.
+https://github.com/leanprover/hex-ecpp/tree/c3127662195cab3c24c729c4bd5f0e8324835c79
+https://github.com/leanprover/hex-ecpp-theory/tree/2911ff9bb39ce993181c03d4c035279744d700bf
+The restored MinimumWitness579.lean includes modifications for projective
+arithmetic with coprimality guards, an elementary point bound, embedded PARI
+certificate data and a single-file layout.
+
+Archive changes include new expository documentation and verification
+scripts, relative paths, annotated historical records, Markdown link
+adjustments, removal of operational metadata, portable output for the
+three numerical recipes and read-only exports of selected data tables.
+Linked literature, external packages and other repositories remain subject
+to their own licenses. Their inclusion as references implies no endorsement.
+

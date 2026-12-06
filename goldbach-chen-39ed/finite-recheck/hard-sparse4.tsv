@@ -1,0 +1,22 @@
+# rights=2050 split=4 split_cases=60480 conditional_limit=307 tested_prime_limit=200000 unused_large_prime_cap=14
+k	at_least
+0	2050
+1	1475
+2	1141
+3	957
+4	810
+5	711
+6	630
+7	554
+8	487
+9	427
+10	372
+11	320
+12	273
+13	228
+14	186
+15	143
+16	100
+17	60
+18	23
+19	0

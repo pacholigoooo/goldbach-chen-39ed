@@ -1,0 +1,6 @@
+* -text
+*.lean linguist-language=Lean
+*.csv linguist-generated=true
+*.tsv linguist-generated=true
+SHA256SUMS linguist-generated=true
+

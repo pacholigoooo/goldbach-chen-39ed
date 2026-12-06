@@ -1,0 +1,6 @@
+declaration	printed_axioms
+Chen39CofactorP3Closure.logarithmic_witnesses_of_uniform_charged_mass	propext, sorryAx, Classical.choice, Quot.sound
+Chen39CofactorP3Closure.same_q_witness	propext, sorryAx, Classical.choice, Quot.sound
+Chen39MarkedBandUpper.cofactor_lower_three	propext, sorryAx, Classical.choice, Quot.sound
+Chen39MarkedBandUpper.cofactor_upper_two	propext, sorryAx, Classical.choice, Quot.sound
+QuantRowsToJoint39MarkedOverlap.physical_double_failure_count	propext, sorryAx, Classical.choice, Quot.sound

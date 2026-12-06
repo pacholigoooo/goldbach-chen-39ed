@@ -1,0 +1,24 @@
+# rights=2007 split=5 split_cases=1451520 conditional_limit=307 tested_prime_limit=300000 prefix_depth=2 unused_large_prime_cap=10
+k	at_least
+0	2007
+1	1430
+2	1093
+3	913
+4	771
+5	674
+6	602
+7	535
+8	481
+9	429
+10	379
+11	333
+12	297
+13	255
+14	215
+15	176
+16	143
+17	111
+18	80
+19	49
+20	20
+21	0

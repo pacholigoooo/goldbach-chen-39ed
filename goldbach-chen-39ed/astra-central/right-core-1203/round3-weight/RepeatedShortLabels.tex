@@ -1,0 +1,96 @@
+\documentclass{article}
+\usepackage{amsmath,amssymb}
+\begin{document}
+\section*{Repeated actual short divisors in the same-point bad inventory}
+
+Fix one hard row, one right coordinate, and one compatible wheel. Write
+\(L=\log X\), \(J=1+\log L\), and \(V_n=V_n(w)\) for the actual six-root
+product at the common transferred cutoff. All labels below are genuine factors
+of the same right point. The two broad angular label ranges \(\mathcal P\)
+and \(\mathcal S\) have reciprocal sums at most \(H_1,H_2\), respectively,
+where both bounds are fixed. A canonical choice of ordered pair can be made
+on the right inventory before testing the left; when a collision is excluded,
+discard that incidence instead of changing the pair.
+
+Suppose the surviving bad inventory at each \(n\in E\) satisfies
+\[
+ \sum_{r,s} W_{n,r,s}\ge a X V_n,
+ \qquad
+ W_{n,r,s}\le C X V_n/(rs).
+\]
+Here \(W_{n,r,s}\) counts distinct actual right integers. The first inequality
+is the alternative when the corrected \(P_9\) points themselves do not supply
+enough mass. Passing to a common coordinate and wheel costs only a fixed
+factor in the number of targets.
+
+Put \(\zeta=a/(4H_1H_2)\), and call a pair heavy at \(n\) if
+\(W_{n,r,s}\ge\zeta X V_n/(rs)\). The light pairs account for at most one
+quarter of the lower bound, so the heavy pairs have reciprocal mass at least
+\(\gamma=3a/(4C)\). For each target retain the first labels whose heavy second
+labels have reciprocal mass at least \(\gamma/(2H_1)\).
+The retained first labels have reciprocal mass at least
+\(\gamma/(2H_2)\). Each retained first label therefore supplies
+\(\gg X V_n/r\) genuine right points, not just a positive number of labels.
+
+Double counting these reciprocal masses over \(E\) gives one fixed first
+label \(r\) retained on \(T_r\gg |E|\) targets. Applying the same argument
+to the heavy second labels on those targets yields a family of fixed second
+labels of positive reciprocal mass, each heavy on \(T\gg |E|\) targets.
+For example, retain second labels which are heavy on at least
+\(\gamma T_r/(4H_1H_2)\) targets. Their reciprocal mass is at least
+\(\gamma/(4H_1)\). The original angular separation supplies the corresponding
+power lower bound on their number and a logarithmic lower bound on the
+number of occupied dyadic intervals.
+
+\section*{Reuse of a single physical right integer}
+
+Fix one of these pairs \(d=rs\), and let \(E_d\) be its heavy target set.
+The right integer is in a single class modulo \(1050d\); the four right
+forms already pass a fixed positive power cutoff. A four-root integer
+Selberg upper bound therefore gives a bank of at most
+\(B_d\ll X/(dL^4)\) distinct right integers. Let
+\(H=\sum_{n\in E_d} V_n\). The number of genuine incidences is
+\(I\gg (X/d)H\). Hence right integers of degree at least \(cL^4H\)
+carry at least half of the incidences, for a sufficiently small fixed \(c\).
+In particular their degrees are \(\gg |E_d|/L^2\).
+
+For two distinct targets \(n,n'\), use an integer Selberg upper bound in
+the same progression on the four right roots and the two left roots for
+each target. Choose a power cutoff smaller than the minimum of all cutoffs
+and label exponents. No new left equation is identically repeated, since
+\(n-n'\) is a nonzero multiple of six. For primes above a fixed threshold,
+let \(R\) be the four right roots, \(a_i=|L_i\setminus R|\), and
+\(b=|(L_1\cup L_2)\setminus R|\). The logarithm of the ratio of the local
+intersection density to the product of the two single-target densities
+divided by the right density is
+\[
+ \frac{a_1+a_2-b}{\ell}+O(\ell^{-2}).
+\]
+The first-order term is at most \(2/\ell\), and is supported on primes
+dividing \((n-n')(n-n'-2)(n-n'+2)\). The product of these local losses
+is \(O(J^2)\): sum prime reciprocals up to \(L\), and use the size of
+the nonzero integer for the remaining primes. Changing between fixed power
+cutoffs affects only fixed constants. The Selberg rounding error is absorbed
+by choosing its radius as a sufficiently small fixed power. Thus the overlap
+for \(n,n'\) is
+\[
+ \ll \frac{X}{d} L^4 J^2 V_nV_{n'} .
+\]
+The corresponding argument for \(k\) distinct targets replaces \(2\) by
+\(2(k-1)\), because
+\(\sum_i|L_i\setminus R|-|\bigcup_i L_i\setminus R|\le 2(k-1)\).
+
+Writing \(D(q)\) for the degree of an actual right integer, the pair bound
+gives \(\sum_q D(q)(D(q)-1)\ll (X/d)L^4J^2H^2\).
+For the heavy right integers their degrees tend to infinity when \(E_d\)
+has the prescribed power size. Cauchy's inequality on their total incidence
+mass gives at least
+\[
+ \gg \frac{X}{dL^4J^2}
+\]
+distinct heavy right integers. All retain the same double label, the same
+true right cofactor, and both original companion masks. For different second
+labels the canonical right inventories are disjoint. These are statements
+about the actual bad inventory's concentration. They do not provide a
+negative sign or a global upper bound for that inventory.
+\end{document}

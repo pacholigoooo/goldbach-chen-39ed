@@ -1,0 +1,4 @@
+'Chen39SourceFourier.ranked_physical_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chen39SourceFourier.canonical_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chen39SourceFourier.canonical_genuine_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chen39SourceFourier.ranked_block_auxiliary_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]

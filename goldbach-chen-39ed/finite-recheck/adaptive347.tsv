@@ -1,0 +1,26 @@
+# rights=1975 split=5 split_cases=1451520 conditional_limit=307 tested_prime_limit=300000 prefix_depth=2 unused_large_prime_cap=10
+k	at_least
+0	1975
+1	1379
+2	1069
+3	886
+4	756
+5	661
+6	598
+7	537
+8	483
+9	433
+10	383
+11	339
+12	295
+13	256
+14	215
+15	183
+16	149
+17	117
+18	86
+19	57
+20	29
+21	1
+22	0
+# extra_depth=8 k=21 survivors=30 additional_splits=1342 checked=1

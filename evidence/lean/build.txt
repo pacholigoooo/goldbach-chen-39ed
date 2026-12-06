@@ -1,0 +1,55 @@
+Checking QuantRowsToJoint39ExplicitFourier.lean
+'QuantRowsToJoint39ExplicitFourier.ranked_physical_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantRowsToJoint39ExplicitFourier.canonical_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantRowsToJoint39ExplicitFourier.canonical_genuine_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking QuantRowsToJoint39Assembly.lean
+'QuantRowsToJoint39Assembly.row_pair_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantRowsToJoint39Assembly.exceptions_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantRowsToJoint39Assembly.count_of_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantRowsToJoint39Assembly.select_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantRowsToJoint39Assembly.row_model_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantRowsToJoint39Assembly.eventually_power_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantRowsToJoint39Assembly.eventually_density_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantRowsToJoint39Assembly.eventually_six_rounding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantRowsToJoint39Assembly.eventual_block_counts_of_debits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantRowsToJoint39Assembly.transport_to_original_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantRowsToJoint39Assembly.fixed_power_counts_of_debits' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking QuantRowsToJoint39DebitBudget.lean
+'QuantRowsToJoint39DebitBudget.leftRoots_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantRowsToJoint39DebitBudget.canonical_model_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantRowsToJoint39DebitBudget.canonical_finite_debit_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantRowsToJoint39DebitBudget.eventually_square_density_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantRowsToJoint39DebitBudget.eventually_rank_debit_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking QuantRowsToJoint39Final.lean
+'QuantRowsToJoint39Final.fixed_power_joint_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking QuantRowsToJoint39Squarefree.lean
+'QuantRowsToJoint39Squarefree.product_failure_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking QuantRowsToJoint39RelativeCount.lean
+Checking QuantRowsToJoint39Omega.lean
+'QuantRowsToJoint39Omega.joint_squarefree_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantRowsToJoint39Omega.eventually_joint_factor_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantRowsToJoint39Omega.log_factor_cap_pays' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking QuantRowsToJoint39OmegaFinal.lean
+'QuantRowsToJoint39OmegaFinal.bounded_joint_subset_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantRowsToJoint39OmegaFinal.original_rank_log_joint_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Chen39PowerPositive.lean
+'Chen39PowerPositive.factor_counts_on_right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chen39PowerPositive.almost_all_bounded_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Chen39RightProjection.lean
+'Chen39RightProjection.distinct_right_supply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chen39RightProjection.mem_projections' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Chen39RightProjectionUpper.lean
+'Chen39RightProjectionUpper.right_supply_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Chen39FiveAdjustedWeight.lean
+'Chen39FiveAdjustedWeight.true_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chen39FiveAdjustedWeight.positive_mass_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chen39FiveAdjustedWeight.mass_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Review39Ordinary.lean
+'QuantRowsToJoint39ExplicitFourier.ranked_physical_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantRowsToJoint39Final.fixed_power_joint_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chen39PowerPositive.almost_all_bounded_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuantRowsToJoint39OmegaFinal.original_rank_log_joint_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chen39RightProjectionUpper.right_supply_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chen39FiveAdjustedWeight.true_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chen39FiveAdjustedWeight.positive_mass_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+All ordinary-chain checks passed.

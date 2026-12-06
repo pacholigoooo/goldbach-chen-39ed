@@ -1,0 +1,42 @@
+{
+  "equal_coefficients_by_shift": {
+    "2": {
+      "checked_modulus_pairs": 5998,
+      "checked_root_pairs": 125044,
+      "root_pairs_with_a_nontrivial_root": 101052
+    },
+    "4": {
+      "checked_modulus_pairs": 5998,
+      "checked_root_pairs": 124964,
+      "root_pairs_with_a_nontrivial_root": 100972
+    },
+    "6": {
+      "checked_modulus_pairs": 3999,
+      "checked_root_pairs": 55720,
+      "root_pairs_with_a_nontrivial_root": 39724
+    },
+    "8": {
+      "checked_modulus_pairs": 5998,
+      "checked_root_pairs": 125176,
+      "root_pairs_with_a_nontrivial_root": 101184
+    }
+  },
+  "largest_first_modulus": 12000,
+  "status": "finite exact integer checks passed",
+  "unequal_coefficients_original_B353_witness": {
+    "U": 4795631,
+    "V": 23978161,
+    "a": 11,
+    "b": 5,
+    "centered_numerator": 117522,
+    "n": 56409262,
+    "p": 32431109,
+    "p_plus_2": 32431111,
+    "parameter": 0,
+    "q": 23978153,
+    "q_plus_6": 23978159,
+    "root_q": 8721109,
+    "root_q_plus_6": 9595181,
+    "scale": 28209591
+  }
+}
